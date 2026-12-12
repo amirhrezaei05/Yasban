@@ -6,7 +6,7 @@
 # -----------------------------------------------------------------------------
 # Paths
 # -----------------------------------------------------------------------------
-INPUT_PATH  = "input/sample.mp4"   # Path to your source video
+INPUT_PATH = r"C:\Users\Amir Hossein\project\yasban\person-tracker\input\first.mp4"   # Path to your source video
 OUTPUT_PATH = "output/tracked.mp4" # Where the processed video will be saved
 
 # -----------------------------------------------------------------------------
